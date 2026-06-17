@@ -1,0 +1,2 @@
+spring.application.name=tp15-spring-boot-docker
+server.port=8080

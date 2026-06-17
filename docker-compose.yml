@@ -1,0 +1,10 @@
+services:
+  tp15-app:
+    build: .
+    image: tp15-spring-boot-docker:latest
+    container_name: tp15-spring-boot-docker
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    restart: unless-stopped
