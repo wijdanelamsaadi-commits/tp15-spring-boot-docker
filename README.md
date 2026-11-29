@@ -80,4 +80,5 @@ docker compose down
 - Le Dockerfile copie le fichier JAR depuis `target/`; executer `mvn clean package` avant `docker build`.
 - `.dockerignore` evite de copier les fichiers inutiles dans le contexte Docker.
 - Le port expose par le conteneur est `8080`.
+- Le processus Java utilise le compte non privilégié `10001:10001` dans le conteneur.
 - Aucun mot de passe, secret, API key ou credential prive n'est versionne.
